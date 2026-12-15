@@ -6,7 +6,7 @@ Canonical page: https://bounty.github.com/targets/github-cli
 
 [GitHub CLI](https://cli.github.com) is an open source command line tool for working with your GitHub.com account. It is built with Golang, and performs several GitHub.com commands from your terminal, such as viewing, commenting and performing other actions on issues and PRs.
 
-Even if the issue you identified is out-of-scope and ineligible for our bounty program, we encourage you to [open an issue upstream](https://github.com/cli/cli). Please see [our severity guidelines](https://bounty.github.com/rewards) for more information about how severities are calculated.
+If the issue you identified is out of scope or otherwise ineligible for our bounty program but still presents a security concern, report it privately to the maintainers through a [private security advisory](https://github.com/cli/cli/security/advisories/new), not a public issue. Please see [our severity guidelines](https://bounty.github.com/rewards) for more information about how severities are calculated.
 
 ## Focus areas
 
@@ -37,7 +37,7 @@ An attacker who can already run commands as you, read your files, or set your en
 
 ### Tokens sent to the host you configured
 
-The CLI sends your credentials to the host it is configured to talk to, including GitHub Enterprise Server hosts you have authenticated against. Reports that a token is sent to a configured host, or that a token works against the API it was issued for, are working as designed. A report is eligible if you can show credentials for one host being sent to a different host.
+The CLI sends your credentials to the host it is configured to talk to. A token saved with `gh auth login` is configured for the host you saved it for. As [`gh help environment`](https://cli.github.com/manual/gh_help_environment) documents, `GH_TOKEN` and `GITHUB_TOKEN` are used for `github.com`, any subdomain of `ghe.com`, and `github.localhost`. For environment token selection, the CLI treats every other host as GitHub Enterprise Server and uses `GH_ENTERPRISE_TOKEN` or `GITHUB_ENTERPRISE_TOKEN`, so setting an enterprise token implicitly configures it for all of those hosts. Reports that a token is sent to a host it is configured for, or works against the API it was issued for, are working as designed. A report may be eligible if you can show a token being sent to a host it is not configured for, or to a host the command did not target.
 
 ### Cloning or checking out an untrusted repository
 

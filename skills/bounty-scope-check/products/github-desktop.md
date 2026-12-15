@@ -6,7 +6,7 @@ Canonical page: https://bounty.github.com/targets/github-desktop
 
 [GitHub Desktop](https://desktop.github.com) is an open-source [Electron](https://electronjs.org)-based app for working with your GitHub.com or GitHub Enterprise account. It uses the [`dugite`](https://github.com/desktop/dugite) and [`dugite-native`](https://github.com/desktop/dugite-native) libraries for performing git operations.
 
-Even if the issue you identified is out-of-scope and ineligible for our bounty program, we encourage you to [open an issue upstream](https://github.com/desktop/desktop). Please see our [severity guidelines](https://bounty.github.com/rewards) for more information about how severities are calculated.
+If the issue you identified is out of scope or otherwise ineligible for our bounty program but still presents a security concern, report it privately to the maintainers through a [private security advisory](https://github.com/desktop/desktop/security/advisories/new), not a public issue. Please see our [severity guidelines](https://bounty.github.com/rewards) for more information about how severities are calculated.
 
 ## Focus areas
 
