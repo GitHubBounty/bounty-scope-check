@@ -5,7 +5,7 @@ license: See https://bounty.github.com/rules
 compatibility: Works in any agent that supports the Agent Skills format. Network access to https://bounty.github.com is optional when the reference files are present locally; it is used to check whether this copy is current and to fetch any reference that is missing.
 metadata:
   source: https://bounty.github.com
-  built_on: "2026-11-05"
+  built_on: "2026-12-17"
 ---
 
 # GitHub Bug Bounty scope check
@@ -27,7 +27,7 @@ evidence the researcher provides. It is not pre-approval or a guarantee of eligi
 severity, remediation, or reward. GitHub makes the final decision, and a valid finding
 may receive no bounty if it is already known or duplicates an earlier report.
 
-Content is generated from https://bounty.github.com. Generated on **2026-11-05**.
+Content is generated from https://bounty.github.com. Generated on **2026-12-17**.
 
 Resolve every referenced file path relative to the directory containing this
 `SKILL.md` and prefer the local copy. If a referenced file is unavailable locally,

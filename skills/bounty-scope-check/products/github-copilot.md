@@ -6,7 +6,7 @@ Canonical page: https://bounty.github.com/targets/github-copilot
 
 [GitHub Copilot](https://github.com/features/copilot) is an AI coding assistant that suggests code and entire functions in real-time, right from your editor.
 
-[First-party Copilot Features](https://docs.github.com/en/copilot) available under `https://github.com/copilot` are in scope, including newly launched features that appear there.
+Publicly accessible [first-party Copilot features and services](https://docs.github.com/en/copilot) are in scope. This includes features available under `https://github.com/copilot` and services served from `*.githubcopilot.com`, such as the GitHub remote MCP endpoint at `https://api.githubcopilot.com/mcp/`.
 
 [GitHub Copilot CLI](https://docs.github.com/en/copilot/concepts/agents/about-copilot-cli) is in scope for this program. It gives you quick access to a powerful AI agent from your terminal and can help you complete development tasks more efficiently.
 
